@@ -202,7 +202,11 @@ h1,h2,h3{margin:0}
 .gb-next:hover{background:var(--green);border-color:var(--green);color:#fff}
 .gb-next:hover .btn-ic{background:#fff;color:var(--green-dark);transform:translateX(3px)}
 .gb-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dfe5dc;border-radius:16px;box-shadow:0 16px 36px rgba(20,40,18,.12)}
-.gb-media iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.gb-yt{position:absolute;inset:0;display:block}
+.gb-yt img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.gb-yt:hover img{transform:scale(1.05)}
+.gb-yt .play{width:64px;height:64px;pointer-events:none}
+.gb-yt .play svg{width:26px;height:26px}
 .gb-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s,transform 7s}
 .gb-slides img.active{opacity:1;transform:scale(1.05)}
 .gb-open{position:absolute;inset:0;z-index:2;cursor:zoom-in}
