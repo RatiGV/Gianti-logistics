@@ -150,9 +150,9 @@ h1,h2,h3{margin:0}
 .hero-row{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
 .hero-title{font-family:"LFT Etica",var(--font-latin);font-size:60px;font-weight:300;line-height:1.1;letter-spacing:0;text-shadow:0 6px 30px rgba(0,0,0,.25);opacity:0;animation:fadeUp 1s .15s var(--ease) forwards}
 .hero-line{display:block;height:1px;margin-top:clamp(18px,2.4vw,30px);background:linear-gradient(90deg,rgba(255,255,255,.85),rgba(255,255,255,.15));transform-origin:left;transform:scaleX(0);animation:lineIn 1.2s .5s var(--ease) forwards}
-.btn-news{flex:none;display:inline-flex;align-items:center;gap:14px;background:var(--green);color:#fff;border-radius:999px;padding:8px 8px 8px 26px;font-weight:700;font-size:clamp(14px,1.2vw,17px);box-shadow:0 14px 34px rgba(108,192,74,.4);transition:background .3s,transform .3s var(--ease),box-shadow .3s;opacity:0;animation:fadeUp 1s .35s var(--ease) forwards}
-.btn-news .btn-ic{width:40px;height:40px;background:#fff;color:var(--green-dark)}
-.btn-news:hover{background:var(--green-dark);transform:translateY(-2px);box-shadow:0 18px 40px rgba(79,160,47,.45)}
+.btn-news{flex:none;display:inline-flex;align-items:center;gap:12px;background:var(--green);color:#fff;border-radius:4px;padding:13px 22px;font-weight:700;font-size:clamp(13px,1.05vw,15px);letter-spacing:.04em;border:1px solid var(--green);transition:background .25s,border-color .25s;opacity:0;animation:fadeUp 1s .35s var(--ease) forwards}
+.btn-news .btn-ic{width:auto;height:auto;background:none;border-radius:0;color:#fff}
+.btn-news:hover{background:var(--green-dark);border-color:var(--green-dark)}
 .btn-news:hover .btn-ic{transform:translateX(4px)}
 @keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.08)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
