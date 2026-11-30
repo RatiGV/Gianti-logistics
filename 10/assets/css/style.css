@@ -340,3 +340,4 @@ h1,h2,h3{margin:0}
 @media (max-width:1599.98px){
   body{zoom:0.8}
 }
+.project-card span.pc-long{font-size:clamp(11px,.8vw,13px);line-height:1.3;bottom:14px}
