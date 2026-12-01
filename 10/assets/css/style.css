@@ -239,7 +239,10 @@ h1,h2,h3{margin:0}
 /* Footer */
 .site-footer{background:linear-gradient(120deg,#1e2a1d,#24401f);color:#cfd8cc;padding:26px 0;border-top:3px solid var(--green)}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.footer-logo{width:210px;height:auto;background:#fff;border-radius:12px;padding:10px 14px}
+.footer-logo{width:238px;height:auto}
+.site-footer .credit{display:inline-block;margin-left:6px;opacity:.85}
+.site-footer .credit a{color:#fff;font-weight:600;text-decoration:none}
+.site-footer .credit a:hover{text-decoration:underline}
 .site-footer p{margin:0;font-size:13px}
 .to-top{width:46px;height:46px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 10px 24px rgba(108,192,74,.35);transition:.3s var(--ease)}
 .to-top svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2.5}

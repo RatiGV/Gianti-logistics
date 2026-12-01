@@ -30,7 +30,7 @@
       photo:"Photo Gallery",video:"Video Gallery",next:"Next",
       contact_us:"Contact Us",address:"Gianti Palace, opposite El. Amashukeli St. 17, Tbilisi, 0160",hours:"Mon - Fri · 09:00 - 18:00",standard_mail:"Standard shipping",project_mail:"Project cargo",
       branches:"Branches",branch_uz:"Uzbekistan, Tashkent, Mirabad district, Afrosiyob street 4B",branch_kz:"Republic of Kazakhstan, Almaty, Seifullin Avenue 404/67, office 304",
-      partners:"Our Partner International Alliances",rights:"All rights reserved."
+      partners:"Our Partner International Alliances",rights:"All rights reserved.",created_by:"Created by"
     },
     ru:{
       sm_history:"История",sm_fleet:"Собственный автопарк",sm_consult:"Консультации",sm_route:"Изучение участка дороги",sm_test:"Тестовые проезды",sm_model:"Компьютерное 2D/3D моделирование",nav_brokerage:"Брокерские услуги",all_videos:"Все видео",
@@ -43,7 +43,7 @@
       photo:"Фотогалерея",video:"Видеогалерея",next:"Далее",
       contact_us:"Свяжитесь с нами",address:"Гианти Палас, напротив ул. Эл. Амашукели 17, Тбилиси, 0160",hours:"Пн - Пт · 09:00 - 18:00",standard_mail:"Стандартные перевозки",project_mail:"Проектные перевозки",
       branches:"Филиалы",branch_uz:"Узбекистан, Ташкент, Мирабадский район, улица Афросиаб 4Б",branch_kz:"Республика Казахстан, Алматы, проспект Сейфуллина 404/67, офис 304",
-      partners:"Наши партнерские международные альянсы",rights:"Все права защищены."
+      partners:"Наши партнерские международные альянсы",rights:"Все права защищены.",created_by:"Создано"
     }
   };
   var i18nEls=$$("[data-i18n]"),phEls=$$("[data-i18n-ph]");
