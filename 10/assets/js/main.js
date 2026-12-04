@@ -300,6 +300,8 @@
     if(open)open.addEventListener("click",function(){openLb(slides,idx)});
     auto();
   });
+  var pgPh=$$(".pg-ph");
+  if(pgPh.length){var pgImgs=pgPh.map(function(b){return $("img",b)});pgPh.forEach(function(b,i){b.addEventListener("click",function(){openLb(pgImgs,i)})})}
   var vg=$("#videoGallery");
   if(vg){
     var pl=$(".play",vg);if(pl)pl.addEventListener("click",function(){
