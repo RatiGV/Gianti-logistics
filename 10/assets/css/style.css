@@ -391,3 +391,11 @@ h1,h2,h3{margin:0}
 .page-map-link{margin-top:10px;font-size:15px}
 .page-map-link a{color:var(--green-dark);font-weight:700}
 @media (max-width:640px){.page-stats{grid-template-columns:repeat(2,1fr)}.ps-v{font-size:18px}}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.projects-grid .project-card{flex:none;min-width:0;width:auto;aspect-ratio:4/3}
+.projects-grid .project-card span{font-size:18px}
+.projects-grid .project-card span.pc-long{font-size:15px}
+@media (max-width:960px){.projects-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.projects-grid{grid-template-columns:1fr}}
+.hero{margin-top:40px}
+@media (max-width:640px){.hero{margin-top:20px}}
